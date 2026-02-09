@@ -1,0 +1,130 @@
+===================================================
+GUIDE DE DEPANNAGE — PROBLEMES COURANTS — CLOUDBOX
+===================================================
+
+PROBLEME 1 : "Je ne peux plus me connecter"
+--------------------------------------------
+Diagnostic :
+1. L'email est-il correct ? (attention aux typos : gmail vs gmai, .fr vs .com)
+2. Le mot de passe est-il correct ? (caps lock ? clavier en AZERTY/QWERTY ?)
+3. Le 2FA est-il active ? (si oui, verifier l'app d'authentification)
+4. Le compte est-il bloque ? (5 tentatives echouees = blocage 30 min)
+
+Solutions :
+- "Mot de passe oublie" → email de reinitialisation (verifier spams)
+- Compte bloque → attendre 30 min ou contacter le support
+- 2FA perdu → codes de secours fournis a l'activation. Sinon : ticket support urgent.
+
+Escalade si :
+- Le client ne recoit pas l'email de reinitialisation apres 3 tentatives
+- Le compte est bloque pour raison de securite (signalement)
+- Le client a perdu son telephone ET ses codes de secours 2FA
+
+---
+
+PROBLEME 2 : "Mes fichiers ont disparu"
+----------------------------------------
+Diagnostic :
+1. Les fichiers sont-ils dans la Corbeille ? (suppression accidentelle)
+2. Un autre membre de l'equipe a-t-il deplace/supprime les fichiers ?
+3. Le stockage est-il plein ? (certains fichiers peuvent ne pas se synchro)
+4. L'app est-elle a jour ? (probleme de sync = fichiers non affiches)
+
+Solutions :
+- Corbeille : restaurer en 1 clic (disponible 30 jours)
+- Membre equipe : verifier l'historique d'activite (Admin > Journal d'activite)
+- Probleme sync : redemarrer l'app, verifier connexion internet
+- Version precedente : clic droit > Historique des versions (90 jours sur Team/Business)
+
+Escalade si :
+- Fichiers absents de la Corbeille ET de l'historique des versions
+- Suspicion de piratage (fichiers supprimes sans action de l'utilisateur)
+- Perte de donnees professionnelles critiques
+
+---
+
+PROBLEME 3 : "Mon abonnement a ete renouvele et je voulais annuler"
+---------------------------------------------------------------------
+Diagnostic :
+1. Le client a-t-il annule AVANT la date de renouvellement ?
+2. Verifier la date du dernier paiement et la date de renouvellement
+
+Solutions :
+- Si annulation oubliee et paiement < 14 jours : remboursement possible
+- Si paiement > 14 jours : mois entame non rembourse, annulation effective a la fin de la periode
+- Toujours proposer de proceder a l'annulation immediate pour eviter le prochain renouvellement
+
+Escalade si :
+- Le client affirme avoir annule mais a ete quand meme debite
+- Montant anormalement eleve (double debit ?)
+
+---
+
+PROBLEME 4 : "Le partage de fichier ne marche pas"
+----------------------------------------------------
+Diagnostic :
+1. Le destinataire a-t-il un compte CloudBox ? (si partage interne)
+2. Le lien de partage est-il expire ? (les liens peuvent avoir une date d'expiration)
+3. Le fichier est-il trop volumineux ? (limite de telechargement pour les liens publics : 2 Go)
+4. Le destinataire a-t-il les droits corrects ? (lecture vs ecriture)
+
+Solutions :
+- Regenerer le lien de partage (clic droit > Partager > Nouveau lien)
+- Verifier les droits (Lecteur peut consulter mais pas modifier)
+- Pour fichiers > 2 Go : partage interne plutot que lien public
+- Verifier que le dossier parent n'a pas de restriction d'acces
+
+---
+
+PROBLEME 5 : "L'application est tres lente"
+--------------------------------------------
+Diagnostic :
+1. Connexion internet lente ? (faire un test de debit)
+2. Beaucoup de fichiers en sync ? (verifier l'icone de sync)
+3. Espace disque local insuffisant ? (min 500 Mo libres)
+4. Application obsolete ? (verifier la version)
+
+Solutions :
+- Mettre a jour l'application (derniere version)
+- Mettre en pause la sync des dossiers volumineux
+- Liberer de l'espace disque local
+- Si persistant : desactiver la sync selective (ne synchro que certains dossiers)
+
+---
+
+PROBLEME 6 : "Je ne retrouve pas un fichier specifique"
+---------------------------------------------------------
+Diagnostic :
+1. Utiliser la barre de recherche (chercher par nom, type, date)
+2. Verifier les dossiers partages (le fichier a peut-etre ete deplace par un collegue)
+3. Verifier la Corbeille
+4. Verifier "Fichiers recents" (page d'accueil)
+
+Solutions :
+- Recherche avancee : filtrer par type (PDF, image, doc), par date, par proprietaire
+- Si dans un dossier partage : demander aux collaborateurs
+- Historique d'activite (Admin > Journal) pour voir les actions recentes
+
+===================================================
+REGLES D'ESCALADE
+===================================================
+
+ESCALADE IMMEDIATE (transfert humain sans delai) :
+- Perte de donnees confirmee (fichiers supprimes hors corbeille et hors historique)
+- Suspicion de piratage / acces non autorise
+- Double debit / probleme de paiement non resolu par les etapes standard
+- Client mentionne une action legale ou menace
+- Donnees personnelles sensibles exposees
+- Harcelement ou comportement inapproprie
+- Client en situation de detresse (perte de travail de these, donnees medicales, etc.)
+
+ESCALADE NORMALE (ticket, reponse sous 24h) :
+- Bug reproductible non resolu par les etapes standard
+- Demande de fonctionnalite urgente (client Business)
+- Question sur la conformite / RGPD / DPA
+- Demande de migration ou export volumineux
+
+NE PAS ESCALADER :
+- Questions couvertes par la FAQ
+- Problemes resolus par les etapes de depannage
+- Demandes de fonctionnalites non urgentes (orienter vers le formulaire feedback)

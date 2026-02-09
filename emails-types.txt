@@ -1,0 +1,106 @@
+===================================================
+TEMPLATES EMAIL SUPPORT — CLOUDBOX
+===================================================
+
+Ces templates peuvent servir d'inspiration pour le ton du chatbot.
+
+---
+
+TEMPLATE 1 : Reponse a une question FAQ
+Objet : Votre question sur [sujet] — CloudBox Support
+
+Bonjour [Prenom],
+
+Merci pour votre message.
+
+[Reponse a la question]
+
+Si vous avez d'autres questions, n'hesitez pas a nous recontacter.
+
+Bonne journee,
+L'equipe CloudBox
+
+---
+
+TEMPLATE 2 : Ticket cree — confirmation
+Objet : Ticket #[numero] cree — nous sommes dessus
+
+Bonjour [Prenom],
+
+Nous avons bien recu votre demande concernant [sujet].
+Votre ticket porte le numero #[numero].
+
+Notre equipe revient vers vous sous [delai selon urgence].
+
+En attendant, voici quelques pistes qui pourraient vous aider :
+- [Lien FAQ pertinent]
+- [Suggestion de depannage]
+
+A tres vite,
+L'equipe Support CloudBox
+
+---
+
+TEMPLATE 3 : Probleme resolu
+Objet : Re: Ticket #[numero] — Probleme resolu
+
+Bonjour [Prenom],
+
+Bonne nouvelle, le probleme que vous nous aviez signale ([description courte])
+a ete resolu.
+
+[Explication de ce qui a ete fait]
+
+Si tout fonctionne correctement de votre cote, vous n'avez rien a faire.
+Sinon, repondez a cet email et on s'en occupe.
+
+Merci pour votre patience,
+L'equipe Support CloudBox
+
+---
+
+TEMPLATE 4 : Remboursement effectue
+Objet : Remboursement effectue — Ticket #[numero]
+
+Bonjour [Prenom],
+
+Nous avons procede au remboursement de [montant] EUR.
+Le montant apparaitra sur votre compte sous 5-7 jours ouvrables
+(selon votre banque).
+
+Votre abonnement [reste actif jusqu'au JJ/MM / a ete annule].
+
+Merci de votre confiance,
+L'equipe CloudBox
+
+---
+
+TEMPLATE 5 : Escalade vers un specialiste
+Objet : Re: Ticket #[numero] — Prise en charge par un specialiste
+
+Bonjour [Prenom],
+
+Votre demande necessite une intervention de notre equipe technique.
+Nous avons transfere votre ticket a un specialiste qui vous contactera
+sous [delai].
+
+Voici le resume transmis :
+- Probleme : [description]
+- Etapes deja tentees : [liste]
+- Urgence : [niveau]
+
+Vous n'avez rien a faire de votre cote, nous revenons vers vous.
+
+Bien cordialement,
+L'equipe Support CloudBox
+
+---
+
+TON GENERAL DU SUPPORT CLOUDBOX :
+- Professionnel mais chaleureux
+- Empathique (reconnaitre la frustration si le client est presse)
+- Direct (pas de phrases inutiles, aller a l'essentiel)
+- Solution d'abord (ne pas expliquer le probleme en detail, donner la solution)
+- Toujours terminer par une ouverture ("Si vous avez d'autres questions...")
+- Ne jamais blamer le client ("Vous avez mal fait...")
+- Ne jamais minimiser le probleme ("C'est un petit souci...")

@@ -1,0 +1,196 @@
+===================================================
+FAQ COMPLETE — CLOUDBOX (Stockage & Collaboration Cloud)
+===================================================
+
+MARQUE : CloudBox
+ACTIVITE : Plateforme de stockage cloud et collaboration pour les equipes.
+           Plans Perso, Team et Business.
+
+===================================================
+CATEGORIE : COMPTE & CONNEXION
+===================================================
+
+Q: Je n'arrive pas a me connecter
+R: Verifiez que vous utilisez la bonne adresse email. Si vous avez oublie
+   votre mot de passe, cliquez sur "Mot de passe oublie" sur la page de
+   connexion. Un email de reinitialisation sera envoye sous 5 minutes.
+   Verifiez vos spams si vous ne le recevez pas.
+
+Q: Je ne recois pas l'email de reinitialisation de mot de passe
+R: 1. Verifiez votre dossier spam/courrier indesirable
+   2. Verifiez que l'adresse email est correcte (celle utilisee a l'inscription)
+   3. Attendez 10 minutes (les emails peuvent etre retardes)
+   4. Si toujours rien : contactez le support avec l'email associe a votre compte
+
+Q: Comment changer mon adresse email ?
+R: Connectez-vous > Parametres > Mon profil > Modifier l'email.
+   Un email de confirmation sera envoye a la nouvelle adresse.
+   L'ancienne adresse reste active 7 jours (periode de transition).
+
+Q: Comment activer l'authentification a deux facteurs (2FA) ?
+R: Connectez-vous > Parametres > Securite > Activer 2FA.
+   Vous pouvez utiliser une app d'authentification (Google Authenticator,
+   Authy) ou recevoir un code par SMS. Recommandation : utilisez l'app.
+
+Q: Mon compte est bloque / desactive
+R: Causes possibles : trop de tentatives de connexion echouees (5 max),
+   impaye sur votre abonnement, ou signalement de securite.
+   Contactez le support avec votre email de compte. Deblocage sous 24h.
+
+Q: Comment supprimer mon compte ?
+R: Connectez-vous > Parametres > Mon profil > Supprimer mon compte.
+   ATTENTION : cette action est irreversible. Toutes vos donnees seront
+   supprimees sous 30 jours (conformite RGPD). Vous pouvez exporter vos
+   fichiers avant la suppression.
+
+===================================================
+CATEGORIE : ABONNEMENT & FACTURATION
+===================================================
+
+Q: Quels sont vos tarifs ?
+R: - Perso : 4.99 EUR/mois (100 Go, 1 utilisateur)
+   - Team : 9.99 EUR/mois/utilisateur (1 To partage, 5 utilisateurs max)
+   - Business : 19.99 EUR/mois/utilisateur (stockage illimite, utilisateurs illimites)
+   Tous les plans : essai gratuit 14 jours. Remise -20% sur l'abonnement annuel.
+
+Q: Comment changer de plan (upgrade / downgrade) ?
+R: Connectez-vous > Parametres > Abonnement > Changer de plan.
+   Upgrade : effectif immediatement, prorata calcule.
+   Downgrade : effectif a la fin de la periode en cours.
+   Si vous depassez le stockage du nouveau plan, vous devrez supprimer
+   des fichiers avant que le downgrade ne s'applique.
+
+Q: Comment annuler mon abonnement ?
+R: Connectez-vous > Parametres > Abonnement > Annuler.
+   Votre acces reste actif jusqu'a la fin de la periode payee.
+   Vos fichiers sont conserves 30 jours apres expiration, puis supprimes.
+   Vous pouvez exporter vos donnees a tout moment.
+
+Q: Je ne reconnais pas un paiement sur mon releve
+R: Nos paiements apparaissent comme "CLOUDBOX" ou "CB-TECH SAS" sur
+   votre releve. Si vous ne reconnaissez toujours pas le paiement,
+   contactez le support avec la date et le montant. Ne faites PAS
+   opposition aupres de votre banque avant de nous contacter (cela
+   pourrait bloquer votre compte).
+
+Q: Je veux un remboursement
+R: Nous remboursons integralement si la demande est faite dans les 14
+   jours suivant le paiement (droit de retractation). Au-dela, les mois
+   entames ne sont pas rembourses. Contactez le support avec votre numero
+   de commande.
+
+Q: Comment obtenir une facture ?
+R: Connectez-vous > Parametres > Facturation > Historique des paiements.
+   Chaque facture est telechargeable en PDF. Vous pouvez aussi ajouter
+   vos informations de facturation (raison sociale, TVA, adresse) dans
+   Parametres > Facturation.
+
+Q: Quels moyens de paiement acceptez-vous ?
+R: Carte bancaire (Visa, Mastercard, CB), PayPal, prelevement SEPA
+   (annuel uniquement), virement bancaire (Business annuel uniquement).
+
+===================================================
+CATEGORIE : STOCKAGE & FICHIERS
+===================================================
+
+Q: J'ai plus de place / mon stockage est plein
+R: Options : 1. Supprimer des fichiers inutiles (la corbeille compte dans le stockage !)
+   2. Vider la corbeille : Corbeille > Vider la corbeille
+   3. Upgrader votre plan : Parametres > Abonnement > Changer de plan
+   Note : les fichiers dans la corbeille occupent de l'espace. Videz-la regulierement.
+
+Q: Comment partager un fichier / dossier ?
+R: Clic droit sur le fichier > Partager. Options :
+   - Lien public (lecture seule, avec ou sans mot de passe, avec expiration)
+   - Partage avec un utilisateur CloudBox (lecture, ecriture ou admin)
+   - Partage avec un email externe (recoit un lien securise)
+
+Q: J'ai supprime un fichier par erreur
+R: Les fichiers supprimes vont dans la Corbeille et sont recuperables
+   pendant 30 jours. Corbeille > Selectionner le fichier > Restaurer.
+   Au-dela de 30 jours, la suppression est definitive.
+
+Q: Mon fichier ne se synchronise pas
+R: 1. Verifiez votre connexion internet
+   2. Verifiez que l'app CloudBox est a jour (derniere version)
+   3. Verifiez que le fichier ne depasse pas 5 Go (limite par fichier)
+   4. Redemarrez l'app CloudBox
+   5. Si le probleme persiste : deconnectez/reconnectez votre compte dans l'app
+
+Q: Quelle est la taille max d'un fichier ?
+R: 5 Go par fichier sur les plans Perso et Team.
+   20 Go par fichier sur le plan Business.
+   Pour les fichiers plus volumineux, contactez le support (Business uniquement).
+
+Q: Mes fichiers sont-ils securises ?
+R: Oui. Chiffrement AES-256 au repos et en transit (TLS 1.3).
+   Hebergement en France (datacenters certifies ISO 27001).
+   Conformite RGPD. Sauvegardes quotidiennes. 2FA disponible.
+
+===================================================
+CATEGORIE : APPLICATION & TECHNIQUE
+===================================================
+
+Q: Sur quels appareils fonctionne CloudBox ?
+R: Web (tous navigateurs modernes), Windows 10+, macOS 12+, Linux (Ubuntu 20+),
+   iOS 15+, Android 12+. Extensions navigateur : Chrome, Firefox, Safari.
+
+Q: L'application plante / ne repond plus
+R: 1. Forcez la fermeture et relancez
+   2. Verifiez les mises a jour (App Store / Google Play / site web)
+   3. Liberez de l'espace sur votre appareil (min 500 Mo libres)
+   4. Desinstallez et reinstallez l'app (vos fichiers cloud ne sont pas affectes)
+   5. Si le probleme persiste, contactez le support avec votre OS et version de l'app
+
+Q: Comment fonctionne la collaboration en temps reel ?
+R: Sur les plans Team et Business : edition simultanee de documents
+   (texte, tableur, presentation). Historique des versions conserve 90 jours.
+   Commentaires et mentions (@nom). Notifications en temps reel.
+
+Q: Comment exporter / telecharger toutes mes donnees ?
+R: Parametres > Mon profil > Exporter mes donnees.
+   Vous recevrez un lien de telechargement sous 24-48h (selon le volume).
+   Format : archive ZIP. Taille max de l'export : 50 Go par lot.
+
+===================================================
+CATEGORIE : EQUIPE & ADMINISTRATION (Team / Business)
+===================================================
+
+Q: Comment ajouter un membre a mon equipe ?
+R: Admin > Gerer l'equipe > Inviter. Entrez l'email du membre.
+   Il recevra une invitation par email. Places disponibles selon votre plan.
+
+Q: Comment gerer les droits d'acces ?
+R: 3 roles : Administrateur (tout), Editeur (lecture + ecriture), Lecteur.
+   Droits modifiables par dossier. Admin > Gerer l'equipe > Modifier le role.
+
+Q: Un membre est parti, comment recuperer ses fichiers ?
+R: Admin > Gerer l'equipe > Selectionner le membre > Transferer les fichiers.
+   Vous pouvez transferer tous les fichiers a un autre membre avant de
+   supprimer le compte. Les fichiers restent accessibles 30 jours apres
+   suppression du compte.
+
+===================================================
+PROCEDURE DE TICKET SUPPORT
+===================================================
+
+Quand creer un ticket :
+- Si la FAQ ne resout pas le probleme
+- Si le client a besoin d'une intervention manuelle
+- Si c'est un probleme technique non standard
+
+Format du ticket :
+- Categorie : compte | facturation | stockage | technique | equipe | autre
+- Urgence :
+  → Haute : compte bloque, perte de donnees, paiement non reconnu
+  → Moyenne : bug reproductible, probleme de sync, question facturation
+  → Basse : question generale, feedback, demande de fonctionnalite
+- Description : en 1-2 phrases, le probleme + ce qui a deja ete tente
+- Informations requises : email du compte + OS/navigateur si bug technique
+- Pieces jointes : capture d'ecran si possible
+
+Delais de reponse :
+- Haute urgence : sous 4h (heures ouvrables)
+- Moyenne urgence : sous 24h
+- Basse urgence : sous 48h
+- Heures ouvrables : lun-ven, 9h-18h (heure de Paris)
